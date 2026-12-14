@@ -2,9 +2,7 @@
 
 An Agent-Based Model (ABM) built with **Project Mesa** (`mesa.discrete_space`, `PropertyLayer`, `DataCollector`, `SolaraViz`, and `SpaceRenderer`) simulating multi-lane highway traffic encountering a metro construction bottleneck inspired by Pune arterial corridors.
 
-> **Visual Preview:** Replace the placeholder below after saving a dashboard screenshot as `screenshot.png` in this folder.
->
-> `![Pune Traffic Bottleneck SolaraViz Dashboard](screenshot.png)`
+![Pune Traffic Bottleneck SolaraViz Dashboard](screenshot.png)
 
 ## Motivation
 
