@@ -4,7 +4,7 @@ from model import VirusModel
 
 # 100 log, 3 bimar se shuruat, 30% infection rate, 10 din me recovery
 model = VirusModel(n_agents=100, width=15, height=15, 
-                   initial_infected=3, infection_rate=0.3, recovery_days=10, seed=42)
+                   initial_infected=3, infection_rate=0.3, recovery_days=10, rng=42)
 
 print(f"{'Day':<5} | {'Healthy 🟢':<12} | {'Infected 🔴':<12} | {'Recovered 🔵':<12}")
 print("-" * 50)
