@@ -91,3 +91,12 @@ When you open a PR on any Mesa repo, link to the relevant work in this learning 
 - [ABM concepts MOOC](https://ocw.tudelft.nl/course-lectures/agent-based-modeling/)
 - [Practical Mesa MOOC](https://www.complexityexplorer.org/courses/172-agent-based-models-with-python-an-introduction-to-mesa)
 - [Matrix chat](https://matrix.to/#/#project-mesa:matrix.org)
+
+
+## Models Built
+
+| Model | Mesa Features Used | Folder |
+|---|---|---|
+| **Schelling Segregation** | `OrthogonalMooreGrid` (`capacity=1`), `CellAgent`, `DataCollector`, `SpaceRenderer` | [schelling](models/schelling) |
+| **SIR Epidemic Spread** | `OrthogonalMooreGrid`, `Enum` state machine, multi-series `DataCollector`, `SolaraViz` | [virus_spread](models/virus_spread) |
+| **Pune Traffic Bottleneck** | `OrthogonalMooreGrid`, `create_property_layer`, `AgentPortrayalStyle`, `PropertyLayerStyle` | [pune_traffic](models/pune_traffic) |
