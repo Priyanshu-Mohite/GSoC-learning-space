@@ -1,7 +1,7 @@
 <!-- After forking, you can update this readme to give an overview of your work and learning, if you want. -->
 
 # Mesa GSoC Learning Space
-This is a template repository for GSoC candidates working on [Mesa](https://github.com/mesa/mesa). Fork it to create your personal learning space.
+Priyanshu Mohite's Project Mesa learning space — documenting my Agent-Based Modeling experiments and learnings toward GSoC 2027
 
 ## What is this?
 Before contributing to Mesa, you need to understand Mesa — not just the API, but how agent-based models work and how Mesa's pieces fit together. This repo is your space to do that learning, visibly.
