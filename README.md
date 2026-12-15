@@ -98,5 +98,5 @@ When you open a PR on any Mesa repo, link to the relevant work in this learning 
 | Model | Mesa Features Used | Folder |
 |---|---|---|
 | **Schelling Segregation** | `OrthogonalMooreGrid` (`capacity=1`), `CellAgent`, `DataCollector`, `SpaceRenderer` | [schelling](models/schelling) |
-| **SIR Epidemic Spread** | `OrthogonalMooreGrid`, `Enum` state machine, multi-series `DataCollector`, `SolaraViz` | [virus_spread](models/virus_spread) |
+| **SIR Epidemic Spread** | `OrthogonalMooreGrid`, `Enum` state machine, multi-series `DataCollector`, `SolaraViz` | [virus_spread](models/virus-spread) |
 | **Pune Traffic Bottleneck** | `OrthogonalMooreGrid`, `create_property_layer`, `AgentPortrayalStyle`, `PropertyLayerStyle` | [pune_traffic](models/pune_traffic) |
